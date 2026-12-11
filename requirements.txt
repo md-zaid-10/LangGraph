@@ -5,3 +5,13 @@ ipykernel
 python-dotenv
 langchain-groq
 langchain_tavily
+langgraph-cli[inmem]
+pymupdf
+transformers
+torch
+pillow
+scikit-learn
+langchain-community
+langchain-text-splitters
+langchain-openai
+faiss-cpu
